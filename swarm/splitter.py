@@ -4,9 +4,9 @@ Splitter —— 递归分解 Agent（增强版）
 无工具时: 纯靠任务描述文本做判断
 """
 
-from agent import Agent
-from contracts import SplitResult
-from tools import ToolRegistry
+from .agent import Agent
+from .contracts import SplitResult
+from .tools import ToolRegistry
 from typing import Optional
 
 SPLITTER_SYSTEM_PROMPT = """你是一个任务分解专家。你的职责是判断一个编程任务是否足够小，并在需要时将其拆分。

@@ -28,10 +28,13 @@ from rich.progress import SpinnerColumn, TextColumn, Progress
 from rich.rule import Rule
 from rich import box
 
-from memory import SharedMemory
-from orchestrator import Orchestrator
-from config import SwarmConfig
-from tools import create_default_registry, create_readonly_registry
+from swarm import (
+    Orchestrator,
+    SharedMemory,
+    SwarmConfig,
+    create_default_registry,
+    create_readonly_registry,
+)
 
 console = Console()
 

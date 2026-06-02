@@ -1,6 +1,6 @@
 import unittest
 
-from contracts import MergeResult, SolveResult, SplitResult, SubTaskSpec
+from swarm.contracts import MergeResult, SolveResult, SplitResult, SubTaskSpec
 
 
 class TestContracts(unittest.TestCase):

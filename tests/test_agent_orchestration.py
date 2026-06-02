@@ -4,15 +4,15 @@ import tempfile
 import unittest
 from unittest.mock import AsyncMock
 
-from agent import Agent
-from config import SwarmConfig
-from contracts import SolveResult
-from memory import SharedMemory
-from merger import Merger
-from orchestrator import Orchestrator
-from solver import Solver
-from splitter import Splitter
-from tools import Tool, ToolRegistry, ToolResult
+from swarm.agent import Agent
+from swarm.config import SwarmConfig
+from swarm.contracts import SolveResult
+from swarm.memory import SharedMemory
+from swarm.merger import Merger
+from swarm.orchestrator import Orchestrator
+from swarm.solver import Solver
+from swarm.splitter import Splitter
+from swarm.tools import Tool, ToolRegistry, ToolResult
 
 
 class EchoTool(Tool):

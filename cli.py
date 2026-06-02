@@ -29,11 +29,14 @@ import os
 import sys
 import time
 
-from agent import Agent
-from memory import SharedMemory
-from orchestrator import Orchestrator
-from config import SwarmConfig
-from tools import create_default_registry, create_readonly_registry
+from swarm import (
+    Agent,
+    Orchestrator,
+    SharedMemory,
+    SwarmConfig,
+    create_default_registry,
+    create_readonly_registry,
+)
 
 
 # ===== 核心功能 =====

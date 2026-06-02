@@ -1,15 +1,18 @@
 """
-main.py —— 入口 + 对比实验（增强版）
+demo.py —— 入口 + 对比实验（Baseline vs Swarm）
 """
 
 import asyncio
 import time
 import os
-from agent import Agent
-from memory import SharedMemory
-from orchestrator import Orchestrator
-from config import SwarmConfig
-from tools import create_default_registry, create_readonly_registry
+from swarm import (
+    Agent,
+    Orchestrator,
+    SharedMemory,
+    SwarmConfig,
+    create_default_registry,
+    create_readonly_registry,
+)
 
 
 # ===== Baseline =====

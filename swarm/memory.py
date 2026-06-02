@@ -7,7 +7,7 @@ import json
 from dataclasses import dataclass, field, asdict
 from typing import Optional
 from datetime import datetime
-from config import SwarmConfig
+from .config import SwarmConfig
 
 
 @dataclass

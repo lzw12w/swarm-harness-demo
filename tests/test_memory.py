@@ -1,8 +1,8 @@
 import json
 import unittest
 
-from config import SwarmConfig
-from memory import Event, SharedMemory
+from swarm.config import SwarmConfig
+from swarm.memory import Event, SharedMemory
 
 
 class TestSharedMemory(unittest.TestCase):

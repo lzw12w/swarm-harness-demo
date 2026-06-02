@@ -10,7 +10,7 @@ import json
 import re
 import httpx
 from typing import Optional
-from tools import ToolRegistry, ToolResult
+from .tools import ToolRegistry, ToolResult
 
 
 class Agent:

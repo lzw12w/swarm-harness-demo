@@ -3,8 +3,8 @@ Merger —— 自底向上合并 Agent（增强版）
 有工具时：合并代码 → 执行验证 → 修复接口不兼容 → 返回可运行的完整程序
 """
 
-from agent import Agent
-from tools import ToolRegistry
+from .agent import Agent
+from .tools import ToolRegistry
 from typing import Optional
 
 MERGER_SYSTEM_PROMPT = """你是一个代码集成专家。你的职责是把多个独立的代码片段合并成一个完整的、可运行的程序。

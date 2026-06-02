@@ -4,7 +4,7 @@ import tempfile
 import textwrap
 import unittest
 
-from tools import (
+from swarm.tools import (
     CodeMap,
     ExecutePython,
     ListFiles,

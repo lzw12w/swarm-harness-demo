@@ -5,13 +5,13 @@ Orchestrator —— 增强版递归编排器
 
 import asyncio
 import json
-from memory import SharedMemory, MemoryNode
-from splitter import Splitter
-from solver import Solver
-from merger import Merger
-from contracts import SplitResult, SolveResult, MergeResult
-from config import SwarmConfig
-from tools import ToolRegistry, create_default_registry, create_readonly_registry
+from .memory import SharedMemory, MemoryNode
+from .splitter import Splitter
+from .solver import Solver
+from .merger import Merger
+from .contracts import SplitResult, SolveResult, MergeResult
+from .config import SwarmConfig
+from .tools import ToolRegistry, create_default_registry, create_readonly_registry
 from typing import Optional
 
 

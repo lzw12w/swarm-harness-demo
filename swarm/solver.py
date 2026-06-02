@@ -4,8 +4,8 @@ Solver —— 叶子节点求解 Agent（增强版）
 无工具时：直接生成代码（原行为）
 """
 
-from agent import Agent
-from tools import ToolRegistry
+from .agent import Agent
+from .tools import ToolRegistry
 from typing import Optional
 
 SOLVER_SYSTEM_PROMPT = """你是一个精准的代码实现者。你只负责实现一个小型、明确的编程任务。
