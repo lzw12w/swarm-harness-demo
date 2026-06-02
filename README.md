@@ -21,9 +21,9 @@
 
 ```
                 ┌────────────┐
-                │ Orchestrator│   ←  并发 / 重试 / 持久化
+                │Orchestrator│   ←  并发 / 重试 / 持久化
                 └─────┬──────┘
-        split / solve / merge
+            split / solve / merge
             ┌─────────┼─────────┐
             ▼         ▼         ▼
        ┌────────┐ ┌────────┐ ┌────────┐
@@ -38,7 +38,7 @@
                       │
                       ▼
               ┌──────────────┐
-              │  ToolRegistry │  ←  exec / read / write / grep
+              │ ToolRegistry │  ←  exec / read / write / grep
               └──────────────┘
 ```
 
@@ -132,7 +132,7 @@ SwarmConfig(
 ## 🧪 测试
 
 ```bash
-pytest -q
+pytest tests/ -q
 ```
 
 覆盖了 contracts 校验、memory 持久化、CLI 参数解析、tools 工具调用、orchestrator 编排等。
@@ -143,19 +143,34 @@ pytest -q
 
 ```
 .
-├── agent.py          # 基础 Agent 类（OpenAI 兼容 + 文本工具调用）
-├── splitter.py       # Splitter 角色
-├── solver.py         # Solver 角色
-├── merger.py         # Merger 角色
-├── orchestrator.py   # 调度器：并发 / 重试 / 持久化
-├── memory.py         # SharedMemory：分解树 + 事件日志
-├── contracts.py      # Splitter / Solver / Merger 之间的强类型契约
-├── tools.py          # 工具系统（exec / read / write / search 等）
-├── config.py         # SwarmConfig 全局配置
-├── cli.py            # 命令行入口
-├── tui.py            # Rich 实时 TUI
-├── main.py           # Baseline vs Swarm 演示
-└── test_*.py         # 单元测试
+├── swarm/                # 核心库
+│   ├── __init__.py       # 对外统一入口
+│   ├── agent.py          # 基础 Agent 类（OpenAI 兼容 + 文本工具调用）
+│   ├── config.py         # SwarmConfig 全局配置
+│   ├── contracts.py      # Splitter / Solver / Merger 之间的强类型契约
+│   ├── memory.py         # SharedMemory：分解树 + 事件日志
+│   ├── tools.py          # 工具系统（exec / read / write / search 等）
+│   ├── splitter.py       # Splitter 角色
+│   ├── solver.py         # Solver 角色
+│   ├── merger.py         # Merger 角色
+│   └── orchestrator.py   # 调度器：并发 / 重试 / 持久化
+│
+├── tests/                # 单元测试
+│   ├── conftest.py
+│   ├── test_agent_orchestration.py
+│   ├── test_cli.py
+│   ├── test_contracts.py
+│   ├── test_memory.py
+│   └── test_tools.py
+│
+├── cli.py                # 命令行入口（run / compare / tree / log）
+├── tui.py                # Rich 实时 TUI
+├── demo.py               # Baseline vs Swarm 演示脚本
+│
+├── requirements.txt
+├── .env.example
+├── LICENSE
+└── README.md
 ```
 
 ---
